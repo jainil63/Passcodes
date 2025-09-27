@@ -29,9 +29,9 @@ If applicable, add screenshots to help explain your problem.
 
 ## Smartphone (please complete the following information):
 
-- Device: [e.g. Google Pixel 9]
-- Android Version: [e.g. 14]
-- App Version: [e.g. v0.1.0]
+-   Device: [e.g. Google Pixel 9]
+-   Android Version: [e.g. 14]
+-   App Version: [e.g. v0.1.0]
 
 ## Additional Context:
 

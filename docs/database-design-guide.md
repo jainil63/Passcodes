@@ -26,9 +26,9 @@ It is a database where user info is stored. It schema changes often between the 
 | Fields       | Property | Constraints                | Description                                                                                             |
 | ------------ | -------- | -------------------------- | ------------------------------------------------------------------------------------------------------- |
 | `id`         | Integer  | PRIMARY KEY, AUTOINCREMENT | --                                                                                                      |
-| `domain`     | Text     | NOT NULL                   | domain/platform name to which password enitity is associated with.                                      |
+| `domain`     | Text     | NOT NULL                   | domain/platform name to which password entity is associated with.                                       |
 | `username`   | Text     | NOT NULL                   | username on that domain / platform. email can be even used as a value.                                  |
-| `password`   | Text     | NOT NULL                   | password for that specfic username on that specfic domain / platform.                                   |
+| `password`   | Text     | NOT NULL                   | password for that specific username on that specific domain / platform.                                 |
 | `notes`      | Text     | NOT NULL                   | notes that you wanna take for that record. more like be some information about account on that platform |
 | `created_at` | Text     | DEFAULT CURRENT_TIMESTAMP  | --                                                                                                      |
 | `updated_at` | Text     | DEFAULT CURRENT_TIMESTAMP  | --                                                                                                      |
